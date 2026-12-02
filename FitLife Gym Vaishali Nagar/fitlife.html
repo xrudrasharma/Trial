@@ -1,0 +1,1025 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New Year 2027 Transformation Campaign | Free 3-Day VIP Trial</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Oswald (Display) & Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@600;700&display=swap"
+    rel="stylesheet" />
+  <style>
+    :root {
+      --bg-obsidian: #09090b;
+      --bg-carbon: #121216;
+      --border-subtle: #27272a;
+      --accent-crimson: #dc2626;
+      --accent-emerald: #10b981;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-obsidian);
+      color: #f4f4f5;
+      overflow-x: hidden;
+    }
+
+    .font-display {
+      font-family: 'Oswald', sans-serif;
+      letter-spacing: 0.02em;
+    }
+
+    /* Subtle dark athletic grid texture */
+    .bg-grid-pattern {
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+
+    /* Crimson radial spotlight */
+    .crimson-glow {
+      background: radial-gradient(circle at 50% 0%, rgba(220, 38, 38, 0.22) 0%, rgba(9, 9, 11, 0) 68%);
+    }
+
+    /* VIP Pass Metallic Card Styling */
+    .vip-pass-card {
+      background: linear-gradient(135deg, #18181b 0%, #09090b 55%, #1f1012 100%);
+      box-shadow: 0 25px 50px -12px rgba(220, 38, 38, 0.25);
+    }
+
+    /* Scroll Reveal Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #09090b;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #27272a;
+      border-radius: 4px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: #dc2626;
+    }
+  </style>
+</head>
+
+<body class="pb-24 md:pb-0 selection:bg-red-600 selection:text-white">
+
+  <!-- =========================================================================
+       STEP 1: EDIT ONLY THESE 11 LINES PER CLIENT GYM (60 SECONDS)
+       STEP 2: DROP 4 PHOTOS IN ./images/ FOLDER:
+               - ./images/hero.jpg   (Wide shot of main gym floor / entrance)
+               - ./images/floor1.jpg (Free weights / squat racks)
+               - ./images/floor2.jpg (Cardio / functional turf zone)
+               - ./images/floor3.jpg (Strength machines / interior)
+  ========================================================================== -->
+  <script>
+    const GYM_CONFIG = {
+      gymName: "FitLife GYM ",
+      tagline: "Serious Strength & Transformation Club",
+      area: "Vaishali Nagar",
+      city: "Jaipur",
+      phone: "917688891224", // Format: 91 + 10-digit mobile number (no spaces or +)
+      rating: "4.8",
+      reviewCount: "355+",
+      timings: "5:30 AM – 10:30 PM (Mon–Sat)",
+      landmark: "Khandelwal Dhabawalas, South Gandhi Path W, Girnar Colony, Girnar Colony South, Vaishali Nagar, Jaipur, Rajasthan 302021",
+      slotsLeft: 11,
+      totalSlots: 30,
+      offerDeadline: "January 10, 2027"
+    };
+  </script>
+
+  <!-- 1. STICKY TOP NAVBAR -->
+  <header class="sticky top-0 z-40 bg-zinc-950/90 backdrop-blur-md border-b border-zinc-800/90">
+    <div class="max-w-6xl mx-auto px-4 py-3.5 flex items-center justify-between gap-3">
+      <a href="#" class="flex items-center gap-2.5 group">
+        <div
+          class="w-9 h-9 rounded-lg bg-red-600 flex items-center justify-center text-white font-display font-bold text-lg shadow-lg shadow-red-600/30">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6.5 6.5v11M17.5 6.5v11M3 9v6M21 9v6M6.5 12h11" />
+          </svg>
+        </div>
+        <div>
+          <span data-gym-name
+            class="font-display text-lg sm:text-xl font-bold tracking-wide text-white uppercase block leading-none">GYM
+            NAME</span>
+          <span class="text-[11px] sm:text-xs text-red-400 font-semibold tracking-wide block mt-0.5">
+            <span data-gym-area>Area</span>, <span data-gym-city>City</span>
+          </span>
+        </div>
+      </a>
+
+      <div class="flex items-center gap-2.5">
+        <a data-call-link href="tel:+910000000000"
+          class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-lg border border-zinc-700 hover:border-zinc-500 bg-zinc-900/80 text-xs sm:text-sm font-semibold text-zinc-200 transition">
+          <svg class="w-4 h-4 text-zinc-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+          </svg>
+          Call Desk
+        </a>
+        <a href="#vip-pass"
+          class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-red-600 hover:bg-red-500 text-white text-xs sm:text-sm font-bold transition shadow-lg shadow-red-600/25">
+          Claim 3-Day Trial
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. HERO SECTION (ABOVE THE FOLD) -->
+  <section class="relative overflow-hidden border-b border-zinc-800 bg-grid-pattern crimson-glow">
+    <div class="max-w-6xl mx-auto px-4 py-12 md:py-20 grid lg:grid-cols-12 gap-10 items-center">
+
+      <!-- Left Copy Column -->
+      <div class="lg:col-span-7 space-y-6">
+        <!-- Trust & Scarcity Pills -->
+        <div class="flex flex-wrap items-center gap-2.5">
+          <div
+            class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-red-950/70 border border-red-500/40 text-xs font-bold text-red-300">
+            <span class="relative flex h-2 w-2">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-red-500"></span>
+            </span>
+            NEW YEAR 2027 BATCH • ONLY <span data-slots-left>11</span> OF <span data-total-slots>30</span> TRIAL SLOTS
+            LEFT
+          </div>
+
+          <div
+            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-zinc-900 border border-zinc-800 text-xs font-semibold text-amber-400">
+            <span>★★★★★</span>
+            <span class="text-white font-bold" data-gym-rating>4.8</span>
+            <span class="text-zinc-400">(<span data-gym-reviews>890+</span> Local Reviews)</span>
+          </div>
+        </div>
+
+        <!-- Display Headline -->
+        <h1
+          class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold uppercase text-white leading-[1.06] tracking-tight">
+          Don't Waste Another January in an Overcrowded Gym. Start 2027 Strong in <span data-gym-area
+            class="text-red-500">Your Area</span>.
+        </h1>
+
+        <!-- Subheadline -->
+        <p class="text-zinc-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+          Train on heavy-duty commercial machines with certified floor coaches who guide your form and Indian diet chart
+          from Day 1. Experience <strong data-gym-name class="text-white font-semibold">our club</strong> free for 3
+          days before you spend a rupee.
+        </p>
+
+        <!-- Dual CTAs -->
+        <div class="flex flex-col sm:flex-row gap-3.5 pt-1">
+          <a href="#vip-pass"
+            class="inline-flex justify-center items-center gap-2 px-6 py-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-extrabold text-sm sm:text-base transition shadow-lg shadow-emerald-500/20">
+            Generate Free 3-Day VIP Pass
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+            </svg>
+          </a>
+          <a data-wa-feecard href="#" target="_blank"
+            class="inline-flex justify-center items-center gap-2 px-6 py-4 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-white font-bold text-sm sm:text-base transition">
+            WhatsApp New Year Fee Card
+          </a>
+        </div>
+
+        <!-- Location & Hours Bar -->
+        <div
+          class="pt-2 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs sm:text-sm text-zinc-400 border-t border-zinc-800/80">
+          <span class="inline-flex items-center gap-1.5">
+            <svg class="w-4 h-4 text-red-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2"
+              viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+            </svg>
+            <span data-gym-landmark>Prime Local Landmark</span>
+          </span>
+          <span class="inline-flex items-center gap-1.5">
+            <svg class="w-4 h-4 text-red-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2"
+              viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <span data-gym-timings>5:30 AM – 10:30 PM</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Right Hero Image Column -->
+      <div class="lg:col-span-5">
+        <div
+          class="relative rounded-2xl overflow-hidden border border-zinc-800 bg-zinc-900 shadow-2xl aspect-[4/3] group">
+          <img src="./images/hero.jpg"
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1000&q=80';"
+            alt="Main Gym Training Floor"
+            class="w-full h-full object-cover group-hover:scale-105 transition duration-700" />
+          <div class="absolute inset-0 bg-gradient-to-t from-zinc-950/90 via-zinc-950/20 to-transparent"></div>
+          <div
+            class="absolute bottom-3.5 left-3.5 right-3.5 bg-zinc-950/90 backdrop-blur-md px-4 py-3 rounded-xl border border-zinc-800 flex items-center justify-between gap-2">
+            <div>
+              <span class="text-xs font-bold text-white block">Zero Joining Pressure</span>
+              <span class="text-[11px] text-zinc-400">Offer valid till <span data-offer-deadline
+                  class="text-zinc-200 font-medium">Jan 10, 2027</span></span>
+            </div>
+            <span
+              class="px-2.5 py-1 rounded-md bg-red-600/20 border border-red-500/40 text-red-400 font-display text-xs font-bold uppercase tracking-wider">
+              2027 Batch
+            </span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 3. INTERACTIVE 90-DAY NEW YEAR GOAL SELECTOR -->
+  <section id="goals" class="py-16 border-b border-zinc-800 bg-zinc-950 reveal">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-red-500">Step 1 • Pick Your Focus</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold uppercase text-white mt-1">
+          What Are You Training For in 2027?
+        </h2>
+        <p class="text-zinc-400 text-sm sm:text-base mt-2">
+          Tap your primary goal below to unlock your recommended 90-day protocol and pre-fill your free trial pass.
+        </p>
+      </div>
+
+      <!-- 3 Goal Cards -->
+      <div class="grid md:grid-cols-3 gap-5" id="goal-cards">
+        <!-- Goal 1 -->
+        <button type="button" data-goal="Fat Loss & Inch Drop (6–10 kg)"
+          data-protocol="90-Day Metabolic Fat Loss Protocol • 45 mins/day, 5 days/week + Indian Calorie Deficit Guide"
+          class="goal-card text-left p-6 rounded-2xl bg-[#121216] border-2 border-red-600 relative transition hover:bg-zinc-900/90 focus:outline-none">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-2.5 py-1 rounded-md bg-red-600/20 text-red-400 text-xs font-bold uppercase">Most
+              Chosen</span>
+            <span
+              class="goal-check w-6 h-6 rounded-full bg-red-600 text-white flex items-center justify-center text-xs font-bold">✓</span>
+          </div>
+          <h3 class="font-display text-2xl font-bold uppercase text-white">Fat Loss & Inch Drop (6–10 KG)</h3>
+          <p class="text-sm text-zinc-400 mt-2 leading-relaxed">
+            Sustainable calorie-deficit Indian meal structure, strength + conditioning circuits, and weekly weight &
+            waist tracking.
+          </p>
+        </button>
+
+        <!-- Goal 2 -->
+        <button type="button" data-goal="Lean Muscle & Strength Gain"
+          data-protocol="90-Day Hypertrophy & Strength Split • Heavy Compound Lifts + Daily Protein Target Plan"
+          class="goal-card text-left p-6 rounded-2xl bg-[#121216] border border-zinc-800 relative transition hover:border-zinc-700 hover:bg-zinc-900/90 focus:outline-none">
+          <div class="flex items-center justify-between mb-4">
+            <span
+              class="px-2.5 py-1 rounded-md bg-zinc-800 text-zinc-300 text-xs font-bold uppercase">Hypertrophy</span>
+            <span
+              class="goal-check w-6 h-6 rounded-full border border-zinc-700 text-transparent flex items-center justify-center text-xs font-bold">✓</span>
+          </div>
+          <h3 class="font-display text-2xl font-bold uppercase text-white">Lean Muscle & Strength</h3>
+          <p class="text-sm text-zinc-400 mt-2 leading-relaxed">
+            Structured progressive overload split, calibrated free weights, strict posture coaching, and veg/non-veg
+            protein targets.
+          </p>
+        </button>
+
+        <!-- Goal 3 -->
+        <button type="button" data-goal="Stamina, Core & Posture"
+          data-protocol="90-Day Athletic Conditioning & Mobility • Joint-Safe Functional Circuits + Core Strength"
+          class="goal-card text-left p-6 rounded-2xl bg-[#121216] border border-zinc-800 relative transition hover:border-zinc-700 hover:bg-zinc-900/90 focus:outline-none">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-2.5 py-1 rounded-md bg-zinc-800 text-zinc-300 text-xs font-bold uppercase">Active
+              Lifestyle</span>
+            <span
+              class="goal-check w-6 h-6 rounded-full border border-zinc-700 text-transparent flex items-center justify-center text-xs font-bold">✓</span>
+          </div>
+          <h3 class="font-display text-2xl font-bold uppercase text-white">Stamina, Core & Posture</h3>
+          <p class="text-sm text-zinc-400 mt-2 leading-relaxed">
+            Joint-friendly functional workouts, desk-posture correction, and high-energy morning or evening routines for
+            busy schedules.
+          </p>
+        </button>
+      </div>
+
+      <!-- Dynamic Protocol Output Bar -->
+      <div
+        class="mt-6 p-5 rounded-2xl bg-zinc-900/90 border border-zinc-800 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-amber-400 block">Recommended Roadmap</span>
+          <p id="selected-protocol-text" class="text-sm sm:text-base font-semibold text-white mt-0.5">
+            90-Day Metabolic Fat Loss Protocol • 45 mins/day, 5 days/week + Indian Calorie Deficit Guide
+          </p>
+        </div>
+        <a id="goal-wa-btn" href="#" target="_blank"
+          class="w-full md:w-auto shrink-0 inline-flex justify-center items-center gap-2 px-5 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-extrabold text-sm transition">
+          Lock This Goal on WhatsApp →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. LIVE INSTANT 3-DAY VIP TRIAL PASS GENERATOR (SIGNATURE WIDGET) -->
+  <section id="vip-pass" class="py-16 border-b border-zinc-800 bg-grid-pattern reveal">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-emerald-400">Step 2 • Test The Floor Free</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold uppercase text-white mt-1">
+          Generate Your 3-Day VIP Trial Pass
+        </h2>
+        <p class="text-zinc-400 text-sm sm:text-base mt-2">
+          Enter your name below to issue an instant digital guest pass, then send it to our front desk on WhatsApp to
+          reserve your slot.
+        </p>
+      </div>
+
+      <div
+        class="grid lg:grid-cols-12 gap-8 items-center bg-[#121216] border border-zinc-800 rounded-3xl p-6 sm:p-10 shadow-2xl">
+        <!-- Left: Pass Customization Inputs -->
+        <div class="lg:col-span-6 space-y-5">
+          <div>
+            <label for="visitor-name" class="block text-xs font-bold uppercase tracking-wider text-zinc-400 mb-2">
+              Your First Name
+            </label>
+            <input type="text" id="visitor-name" maxlength="28" placeholder="e.g., Aarav Sharma"
+              class="w-full px-4 py-3.5 rounded-xl bg-zinc-950 border border-zinc-700 focus:border-red-500 focus:outline-none text-white font-medium text-base placeholder-zinc-600" />
+          </div>
+
+          <div>
+            <label for="visitor-slot" class="block text-xs font-bold uppercase tracking-wider text-zinc-400 mb-2">
+              Preferred Workout Window
+            </label>
+            <select id="visitor-slot"
+              class="w-full px-4 py-3.5 rounded-xl bg-zinc-950 border border-zinc-700 focus:border-red-500 focus:outline-none text-white font-medium text-base">
+              <option value="Morning (6:00 AM – 10:00 AM)">Morning Batch (6:00 AM – 10:00 AM)</option>
+              <option value="Evening (5:00 PM – 9:30 PM)" selected>Evening Batch (5:00 PM – 9:30 PM)</option>
+              <option value="Afternoon / Flexible">Afternoon / Flexible Timing</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="visitor-goal-select"
+              class="block text-xs font-bold uppercase tracking-wider text-zinc-400 mb-2">
+              Primary 2027 Goal
+            </label>
+            <select id="visitor-goal-select"
+              class="w-full px-4 py-3.5 rounded-xl bg-zinc-950 border border-zinc-700 focus:border-red-500 focus:outline-none text-white font-medium text-base">
+              <option value="Fat Loss & Inch Drop (6–10 kg)">Fat Loss & Inch Drop (6–10 kg)</option>
+              <option value="Lean Muscle & Strength Gain">Lean Muscle & Strength Gain</option>
+              <option value="Stamina, Core & Posture">Stamina, Core & Posture</option>
+            </select>
+          </div>
+
+          <p class="text-xs text-zinc-500 flex items-center gap-2">
+            <svg class="w-4 h-4 text-emerald-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2"
+              viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            Includes 3 full days floor access + 1 free body assessment & trainer walkthrough.
+          </p>
+        </div>
+
+        <!-- Right: Live Digital VIP Pass Card -->
+        <div class="lg:col-span-6">
+          <div class="vip-pass-card rounded-2xl border border-red-500/40 p-6 sm:p-7 relative overflow-hidden">
+            <!-- Decorative corner accent -->
+            <div class="absolute -right-10 -top-10 w-36 h-36 rounded-full bg-red-600/15 blur-2xl pointer-events-none">
+            </div>
+
+            <!-- Pass Header -->
+            <div class="flex items-start justify-between gap-3 border-b border-zinc-800 pb-4">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-widest text-red-400 block">Official Guest
+                  Access</span>
+                <h3 data-gym-name class="font-display text-2xl font-bold uppercase text-white mt-0.5">GYM NAME</h3>
+                <span class="text-xs text-zinc-400"><span data-gym-area>Area</span>, <span
+                    data-gym-city>City</span></span>
+              </div>
+              <div class="text-right">
+                <span
+                  class="inline-block px-2.5 py-1 rounded bg-zinc-900 border border-zinc-700 font-mono text-xs font-bold text-amber-400"
+                  id="pass-id-badge">
+                  #NY27-419
+                </span>
+                <span class="block text-[11px] text-emerald-400 font-bold mt-1.5">VALUE: ₹900 → ₹0</span>
+              </div>
+            </div>
+
+            <!-- Pass Holder Details -->
+            <div class="py-5 grid grid-cols-2 gap-4 border-b border-dashed border-zinc-700">
+              <div>
+                <span class="text-[11px] uppercase tracking-wider text-zinc-500 block">Issued To</span>
+                <span id="pass-holder-display"
+                  class="text-base sm:text-lg font-extrabold text-white truncate block mt-0.5">
+                  Valued Guest
+                </span>
+              </div>
+              <div>
+                <span class="text-[11px] uppercase tracking-wider text-zinc-500 block">Preferred Slot</span>
+                <span id="pass-slot-display" class="text-xs sm:text-sm font-semibold text-zinc-200 block mt-1">
+                  Evening (5:00 PM – 9:30 PM)
+                </span>
+              </div>
+              <div class="col-span-2">
+                <span class="text-[11px] uppercase tracking-wider text-zinc-500 block">Selected 2027 Track</span>
+                <span id="pass-goal-display" class="text-xs sm:text-sm font-bold text-red-400 block mt-0.5">
+                  Fat Loss & Inch Drop (6–10 kg)
+                </span>
+              </div>
+            </div>
+
+            <!-- Activate CTA -->
+            <div class="pt-5 space-y-3">
+              <a id="activate-pass-btn" href="#" target="_blank"
+                class="w-full py-4 px-5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-extrabold text-sm sm:text-base flex items-center justify-center gap-2 transition shadow-lg shadow-emerald-500/25">
+                Activate My Pass on WhatsApp →
+              </a>
+              <p class="text-[11px] text-center text-zinc-400">
+                Opens WhatsApp with your pass details pre-filled • Valid until <span data-offer-deadline
+                  class="text-zinc-200">Jan 10, 2027</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. WHY MEMBERS SWITCH TO THIS GYM (PROBLEM -> SOLUTION) -->
+  <section class="py-16 border-b border-zinc-800 bg-zinc-950 reveal">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="max-w-2xl mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-red-500">The Difference</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold uppercase text-white mt-1">
+          Built for People Who Actually Want Results
+        </h2>
+        <p class="text-zinc-400 mt-2 text-sm sm:text-base">
+          Most New Year resolutions fail by February because of broken equipment and zero guidance. Here is how we fix
+          that from Day 1.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="p-7 rounded-2xl bg-[#121216] border border-zinc-800 hover:border-red-500/40 transition space-y-3">
+          <div class="font-display text-red-500 font-bold text-lg tracking-wider">01 / COMMERCIAL EQUIPMENT</div>
+          <h3 class="text-xl font-bold text-white">Heavy-Duty Racks & Smooth Cables</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Calibrated plates, full dumbbell racks, dedicated squat stations, and commercial cardio rows maintained
+            daily—no waiting 20 minutes for a bench.
+          </p>
+        </div>
+
+        <div class="p-7 rounded-2xl bg-[#121216] border border-zinc-800 hover:border-red-500/40 transition space-y-3">
+          <div class="font-display text-red-500 font-bold text-lg tracking-wider">02 / REAL FLOOR COACHING</div>
+          <h3 class="text-xl font-bold text-white">Trainers Who Actually Guide You</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Certified coaches who check your posture, build your beginner workout chart, and give practical Indian
+            home-food nutrition advice without pushing expensive supplements.
+          </p>
+        </div>
+
+        <div class="p-7 rounded-2xl bg-[#121216] border border-zinc-800 hover:border-red-500/40 transition space-y-3">
+          <div class="font-display text-red-500 font-bold text-lg tracking-wider">03 / CLEAN & DISCIPLINED FLOOR</div>
+          <h3 class="text-xl font-bold text-white">Hygienic & Uncrowded Atmosphere</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Sanitized equipment, clean changing rooms, proper ventilation/AC, and a serious, respectful workout
+            environment even during peak evening slots.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. REAL GYM FLOOR GALLERY -->
+  <section id="gallery" class="py-16 border-b border-zinc-800 reveal">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-3">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-red-500">Real Floor Photos</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold uppercase text-white mt-1">
+            Inside <span data-gym-name>Our Facility</span>
+          </h2>
+        </div>
+        <a href="#vip-pass" class="text-sm font-bold text-amber-400 hover:text-amber-300 transition">
+          Book a live floor walkthrough →
+        </a>
+      </div>
+
+      <div class="grid sm:grid-cols-3 gap-5">
+        <!-- Photo 1 -->
+        <div class="group rounded-2xl overflow-hidden border border-zinc-800 bg-[#121216]">
+          <div class="aspect-[4/3] overflow-hidden">
+            <img src="./images/floor1.webp"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=800&q=80';"
+              alt="Free Weights & Squat Zone"
+              class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-4 border-t border-zinc-800">
+            <h3 class="font-bold text-white text-sm">Free Weights & Squat Zone</h3>
+            <p class="text-xs text-zinc-400 mt-0.5">Heavy dumbbell racks, Olympic bars & benches</p>
+          </div>
+        </div>
+
+        <!-- Photo 2 -->
+        <div class="group rounded-2xl overflow-hidden border border-zinc-800 bg-[#121216]">
+          <div class="aspect-[4/3] overflow-hidden">
+            <img src="./images/floor2.webp"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=800&q=80';"
+              alt="Cardio & Conditioning Floor"
+              class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-4 border-t border-zinc-800">
+            <h3 class="font-bold text-white text-sm">Cardio & Conditioning Floor</h3>
+            <p class="text-xs text-zinc-400 mt-0.5">Commercial treadmills, cycles & functional space</p>
+          </div>
+        </div>
+
+        <!-- Photo 3 -->
+        <div class="group rounded-2xl overflow-hidden border border-zinc-800 bg-[#121216]">
+          <div class="aspect-[4/3] overflow-hidden">
+            <img src="./images/floor3.webp"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=800&q=80';"
+              alt="Strength Machines & Training Area"
+              class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-4 border-t border-zinc-800">
+            <h3 class="font-bold text-white text-sm">Strength Machines & Cable Stations</h3>
+            <p class="text-xs text-zinc-400 mt-0.5">Biomechanically smooth selectorized & plate machines</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. NEW YEAR 2027 MEMBERSHIP PASSES (3 TIERS) -->
+  <section id="plans" class="py-16 border-b border-zinc-800 bg-zinc-950 reveal">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-red-500">Limited New Year Offers</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold uppercase text-white mt-1">
+          New Year 2027 Membership Options
+        </h2>
+        <p class="text-zinc-400 mt-2 text-sm sm:text-base">
+          Zero hidden registration charges. Tap any pass below to get current New Year fee cards directly on WhatsApp.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 items-stretch">
+        <!-- Tier 1 -->
+        <div class="p-7 rounded-2xl bg-[#121216] border border-zinc-800 flex flex-col justify-between space-y-6">
+          <div class="space-y-4">
+            <span class="text-xs font-bold uppercase tracking-wider text-zinc-400">Starter Plan</span>
+            <h3 class="font-display text-2xl font-bold uppercase text-white">3-Month Kickstart</h3>
+            <p class="text-sm text-zinc-400">Ideal for building a consistent 90-day workout habit with full gym and
+              cardio access.</p>
+            <ul class="text-sm text-zinc-300 space-y-2.5 pt-3 border-t border-zinc-800/80">
+              <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> Unlimited gym &
+                cardio floor access</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> Initial body
+                assessment & workout split</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> General floor
+                trainer guidance</li>
+            </ul>
+          </div>
+          <a data-wa-plan="3-Month Kickstart Pass" href="#" target="_blank"
+            class="w-full py-3.5 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-white font-bold text-sm text-center transition">
+            Get 3-Month Fee on WhatsApp
+          </a>
+        </div>
+
+        <!-- Tier 2 (Highlighted) -->
+        <div
+          class="p-7 rounded-2xl bg-[#121216] border-2 border-red-600 flex flex-col justify-between space-y-6 relative shadow-2xl shadow-red-600/15">
+          <div
+            class="absolute -top-3.5 left-1/2 -translate-x-1/2 px-3.5 py-1 rounded-full bg-red-600 text-white font-display text-xs font-bold uppercase tracking-wider whitespace-nowrap">
+            Most Popular For Jan 2027
+          </div>
+          <div class="space-y-4">
+            <span class="text-xs font-bold uppercase tracking-wider text-red-400">Guaranteed Accountability</span>
+            <h3 class="font-display text-2xl font-bold uppercase text-white">90-Day Body Transformation (PT)</h3>
+            <p class="text-sm text-zinc-400">1-on-1 personal coaching designed for visible fat loss or muscle gain
+              before April 2027.</p>
+            <ul class="text-sm text-zinc-200 space-y-2.5 pt-3 border-t border-zinc-800">
+              <li class="flex items-center gap-2"><span class="text-red-500 font-bold">✓</span> Dedicated 1-on-1
+                Personal Trainer</li>
+              <li class="flex items-center gap-2"><span class="text-red-500 font-bold">✓</span> Custom Indian diet plan
+                (Veg / Non-Veg)</li>
+              <li class="flex items-center gap-2"><span class="text-red-500 font-bold">✓</span> Weekly weight, inch &
+                strength check-ins</li>
+              <li class="flex items-center gap-2"><span class="text-red-500 font-bold">✓</span> Priority morning/evening
+                slot booking</li>
+            </ul>
+          </div>
+          <a data-wa-plan="90-Day Body Transformation (PT)" href="#" target="_blank"
+            class="w-full py-3.5 rounded-xl bg-red-600 hover:bg-red-500 text-white font-extrabold text-sm text-center transition shadow-lg shadow-red-600/25">
+            Book Free PT Assessment
+          </a>
+        </div>
+
+        <!-- Tier 3 -->
+        <div class="p-7 rounded-2xl bg-[#121216] border border-zinc-800 flex flex-col justify-between space-y-6">
+          <div class="space-y-4">
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Best Per-Month Value</span>
+            <h3 class="font-display text-2xl font-bold uppercase text-white">Annual Value Pass (12 Months)</h3>
+            <p class="text-sm text-zinc-400">Lock in our lowest effective monthly rate for all of 2027 with New Year
+              bonus validity.</p>
+            <ul class="text-sm text-zinc-300 space-y-2.5 pt-3 border-t border-zinc-800/80">
+              <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> 12 months full
+                access + New Year bonus days</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> Free quarterly body
+                composition check</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> Travel freeze option
+                included</li>
+            </ul>
+          </div>
+          <a data-wa-plan="Annual Value Pass (12 Months)" href="#" target="_blank"
+            class="w-full py-3.5 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-white font-bold text-sm text-center transition">
+            Get Annual Offer on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. QUICK CALORIE & PROTEIN ESTIMATOR (VALUE-ADD TOOL) -->
+  <section class="py-16 border-b border-zinc-800 reveal">
+    <div class="max-w-5xl mx-auto px-4">
+      <div class="rounded-3xl bg-gradient-to-br from-zinc-900 to-[#121216] border border-zinc-800 p-6 sm:p-10">
+        <div class="grid md:grid-cols-12 gap-8 items-center">
+          <div class="md:col-span-6 space-y-4">
+            <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Free Nutrition Tool</span>
+            <h2 class="font-display text-2xl sm:text-3xl font-bold uppercase text-white">
+              Check Your 2027 Daily Calorie & Protein Target
+            </h2>
+            <p class="text-sm text-zinc-400 leading-relaxed">
+              80% of your transformation happens in the kitchen. Enter your current body weight to see your daily
+              starting numbers.
+            </p>
+
+            <div class="grid grid-cols-2 gap-3 pt-1">
+              <div>
+                <label for="calc-weight" class="block text-xs font-bold text-zinc-400 mb-1.5">Current Weight
+                  (kg)</label>
+                <input type="number" id="calc-weight" value="72" min="30" max="200"
+                  class="w-full px-3.5 py-2.5 rounded-xl bg-zinc-950 border border-zinc-700 focus:border-amber-400 focus:outline-none text-white font-bold text-base" />
+              </div>
+              <div>
+                <label for="calc-goal" class="block text-xs font-bold text-zinc-400 mb-1.5">Target Goal</label>
+                <select id="calc-goal"
+                  class="w-full px-3.5 py-2.5 rounded-xl bg-zinc-950 border border-zinc-700 focus:border-amber-400 focus:outline-none text-white font-semibold text-sm">
+                  <option value="loss">Fat Loss</option>
+                  <option value="gain">Muscle Gain</option>
+                </select>
+              </div>
+            </div>
+            <p id="calc-error" class="text-xs text-red-400 hidden">Please enter a valid weight between 30 kg and 200 kg.
+            </p>
+          </div>
+
+          <div class="md:col-span-6 bg-zinc-950/90 border border-zinc-800 rounded-2xl p-6 space-y-5">
+            <div class="grid grid-cols-2 gap-4 text-center">
+              <div class="p-4 rounded-xl bg-zinc-900 border border-zinc-800">
+                <span class="text-xs text-zinc-400 block">Daily Calories</span>
+                <span id="out-calories" class="font-display text-3xl font-bold text-white mt-1 block">1,730 kcal</span>
+              </div>
+              <div class="p-4 rounded-xl bg-zinc-900 border border-zinc-800">
+                <span class="text-xs text-zinc-400 block">Daily Protein</span>
+                <span id="out-protein" class="font-display text-3xl font-bold text-red-500 mt-1 block">115 g</span>
+              </div>
+            </div>
+
+            <a id="diet-wa-btn" href="#" target="_blank"
+              class="w-full py-3 px-4 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-amber-400 font-bold text-xs sm:text-sm text-center block transition">
+              Want a custom Indian diet chart for these numbers? Ask our coach on WhatsApp →
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. FAQ ACCORDION -->
+  <section class="py-16 border-b border-zinc-800 bg-zinc-950 reveal">
+    <div class="max-w-4xl mx-auto px-4">
+      <div class="text-center mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-red-500">Got Questions?</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold uppercase text-white mt-1">
+          Common Questions Before Joining
+        </h2>
+      </div>
+
+      <div class="space-y-3" id="faq-container">
+        <!-- FAQ 1 -->
+        <div class="faq-item rounded-2xl bg-[#121216] border border-zinc-800 overflow-hidden">
+          <button type="button"
+            class="faq-trigger w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-bold text-white text-sm sm:text-base">
+            <span>Is the 3-day VIP trial genuinely free?</span>
+            <span class="faq-icon text-red-500 text-xl font-bold transition-transform">+</span>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-sm text-zinc-400 leading-relaxed">
+            Yes, 100% free with zero hidden charges. Generate your pass above, send it on WhatsApp to confirm your slot,
+            and bring clean indoor gym shoes and a towel. You only pay if you love the floor and decide to join.
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item rounded-2xl bg-[#121216] border border-zinc-800 overflow-hidden">
+          <button type="button"
+            class="faq-trigger w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-bold text-white text-sm sm:text-base">
+            <span>I am a complete beginner—will trainers guide me?</span>
+            <span class="faq-icon text-red-500 text-xl font-bold transition-transform">+</span>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-sm text-zinc-400 leading-relaxed">
+            Absolutely. Most of our January members are starting fresh or returning after a long break. Our floor
+            coaches walk you through machine settings, proper posture, and a beginner workout routine from Day 1.
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item rounded-2xl bg-[#121216] border border-zinc-800 overflow-hidden">
+          <button type="button"
+            class="faq-trigger w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-bold text-white text-sm sm:text-base">
+            <span>What are your peak and non-peak workout hours?</span>
+            <span class="faq-icon text-red-500 text-xl font-bold transition-transform">+</span>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-sm text-zinc-400 leading-relaxed">
+            We are open <span data-gym-timings class="text-zinc-200 font-semibold">5:30 AM – 10:30 PM</span>. Peak
+            energy is typically 7:00–9:00 AM and 6:30–8:30 PM, while late mornings and afternoons are super relaxed if
+            you prefer an almost-private floor.
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item rounded-2xl bg-[#121216] border border-zinc-800 overflow-hidden">
+          <button type="button"
+            class="faq-trigger w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-bold text-white text-sm sm:text-base">
+            <span>Do I need to buy expensive protein supplements to see results?</span>
+            <span class="faq-icon text-red-500 text-xl font-bold transition-transform">+</span>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-sm text-zinc-400 leading-relaxed">
+            No. You can hit your daily protein and fat-loss targets using regular Indian home foods (paneer, soya, dal,
+            curd, eggs, chicken). Supplements are completely optional.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-12 bg-zinc-950 px-4 text-center space-y-4">
+    <div>
+      <p data-gym-name class="font-display text-2xl font-bold uppercase text-white tracking-wide">GYM NAME</p>
+      <p class="text-xs sm:text-sm text-zinc-400 mt-1">
+        <span data-gym-landmark>Location</span> &nbsp;•&nbsp; <span data-gym-timings>Timings</span>
+      </p>
+    </div>
+
+    <div class="flex justify-center gap-4 pt-1">
+      <a data-call-link href="tel:+910000000000" class="text-xs font-bold text-zinc-300 hover:text-white underline">Call
+        Front Desk</a>
+      <span class="text-zinc-700">|</span>
+      <a data-wa-feecard href="#" target="_blank"
+        class="text-xs font-bold text-emerald-400 hover:text-emerald-300 underline">WhatsApp Inquiry</a>
+    </div>
+
+    <p class="text-[11px] text-zinc-600 pt-4">
+      Digital Growth Funnel crafted by <a href="https://advize.co.in" target="_blank"
+        class="text-zinc-400 hover:text-white font-semibold">ADVIZE (advize.co.in)</a>
+    </p>
+  </footer>
+
+  <!-- 10. STICKY MOBILE BOTTOM CONVERSION BAR -->
+  <div
+    class="fixed bottom-0 inset-x-0 z-50 md:hidden bg-zinc-950/95 backdrop-blur-md border-t border-zinc-800 p-3 grid grid-cols-5 gap-2.5 shadow-2xl">
+    <a data-call-link href="tel:+910000000000"
+      class="col-span-2 py-3 rounded-xl bg-zinc-900 border border-zinc-700 text-white font-bold text-xs flex items-center justify-center gap-1.5">
+      <svg class="w-4 h-4 text-red-500" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round"
+          d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+      </svg>
+      Call Gym
+    </a>
+    <a href="#vip-pass"
+      class="col-span-3 py-3 rounded-xl bg-emerald-500 text-zinc-950 font-extrabold text-xs flex items-center justify-center gap-1.5 shadow-lg shadow-emerald-500/20">
+      WhatsApp 3-Day Free Trial →
+    </a>
+  </div>
+
+  <!-- APPLICATION LOGIC -->
+  <script>
+    (function () {
+      // 1. Inject GYM_CONFIG across DOM
+      document.title = `${GYM_CONFIG.gymName} (${GYM_CONFIG.area}) | New Year 2027 Free 3-Day Trial`;
+
+      const setText = (selector, value) => {
+        document.querySelectorAll(selector).forEach(el => { el.textContent = value; });
+      };
+
+      setText('[data-gym-name]', GYM_CONFIG.gymName);
+      setText('[data-gym-area]', GYM_CONFIG.area);
+      setText('[data-gym-city]', GYM_CONFIG.city);
+      setText('[data-gym-rating]', GYM_CONFIG.rating);
+      setText('[data-gym-reviews]', GYM_CONFIG.reviewCount);
+      setText('[data-gym-timings]', GYM_CONFIG.timings);
+      setText('[data-gym-landmark]', GYM_CONFIG.landmark);
+      setText('[data-slots-left]', GYM_CONFIG.slotsLeft);
+      setText('[data-total-slots]', GYM_CONFIG.totalSlots);
+      setText('[data-offer-deadline]', GYM_CONFIG.offerDeadline);
+
+      document.querySelectorAll('[data-call-link]').forEach(el => {
+        el.href = `tel:+${GYM_CONFIG.phone}`;
+      });
+
+      const buildWaUrl = (text) => `https://wa.me/${GYM_CONFIG.phone}?text=${encodeURIComponent(text)}`;
+
+      // Fee card buttons
+      const feeMsg = `Hi ${GYM_CONFIG.gymName} team, I saw your New Year 2027 page and would like the membership fee card & free 3-day trial details.`;
+      document.querySelectorAll('[data-wa-feecard]').forEach(el => {
+        el.href = buildWaUrl(feeMsg);
+      });
+
+      // Membership tier buttons
+      document.querySelectorAll('[data-wa-plan]').forEach(el => {
+        const plan = el.getAttribute('data-wa-plan');
+        const msg = `Hi ${GYM_CONFIG.gymName} team, please share the New Year 2027 offer & fee details for the ${plan}.`;
+        el.href = buildWaUrl(msg);
+      });
+
+      // 2. Interactive Goal Selector + Sync with VIP Pass
+      const goalCards = document.querySelectorAll('.goal-card');
+      const protocolText = document.getElementById('selected-protocol-text');
+      const goalWaBtn = document.getElementById('goal-wa-btn');
+      const visitorGoalSelect = document.getElementById('visitor-goal-select');
+
+      function setActiveGoal(goalName, protocolDesc) {
+        goalCards.forEach(card => {
+          const isMatch = card.getAttribute('data-goal') === goalName;
+          const badge = card.querySelector('.goal-check');
+          if (isMatch) {
+            card.classList.remove('border', 'border-zinc-800');
+            card.classList.add('border-2', 'border-red-600');
+            badge.classList.remove('border', 'border-zinc-700', 'text-transparent');
+            badge.classList.add('bg-red-600', 'text-white');
+            if (protocolDesc && protocolText) protocolText.textContent = protocolDesc;
+          } else {
+            card.classList.remove('border-2', 'border-red-600');
+            card.classList.add('border', 'border-zinc-800');
+            badge.classList.remove('bg-red-600', 'text-white');
+            badge.classList.add('border', 'border-zinc-700', 'text-transparent');
+          }
+        });
+
+        if (goalWaBtn) {
+          goalWaBtn.href = buildWaUrl(
+            `Hi ${GYM_CONFIG.gymName} team, I want to join the New Year 2027 batch for "${goalName}". Please share free trial timings & fees.`
+          );
+        }
+
+        if (visitorGoalSelect && visitorGoalSelect.value !== goalName) {
+          visitorGoalSelect.value = goalName;
+        }
+        updateVipPass();
+      }
+
+      goalCards.forEach(card => {
+        card.addEventListener('click', () => {
+          setActiveGoal(card.getAttribute('data-goal'), card.getAttribute('data-protocol'));
+        });
+      });
+
+      // 3. Live 3-Day VIP Trial Pass Generator
+      const nameInput = document.getElementById('visitor-name');
+      const slotSelect = document.getElementById('visitor-slot');
+      const passHolderDisplay = document.getElementById('pass-holder-display');
+      const passSlotDisplay = document.getElementById('pass-slot-display');
+      const passGoalDisplay = document.getElementById('pass-goal-display');
+      const activatePassBtn = document.getElementById('activate-pass-btn');
+      const passIdBadge = document.getElementById('pass-id-badge');
+
+      const randomCode = `NY27-${Math.floor(100 + Math.random() * 899)}`;
+      if (passIdBadge) passIdBadge.textContent = `#${randomCode}`;
+
+      function updateVipPass() {
+        const rawName = (nameInput?.value || '').trim();
+        const displayName = rawName || 'Valued Guest';
+        const slotVal = slotSelect?.value || 'Evening (5:00 PM – 9:30 PM)';
+        const goalVal = visitorGoalSelect?.value || 'Fat Loss & Inch Drop (6–10 kg)';
+
+        if (passHolderDisplay) passHolderDisplay.textContent = displayName;
+        if (passSlotDisplay) passSlotDisplay.textContent = slotVal;
+        if (passGoalDisplay) passGoalDisplay.textContent = goalVal;
+
+        const waPassMsg =
+          `Hi ${GYM_CONFIG.gymName} team! I just generated my Free 3-Day VIP Trial Pass.\n` +
+          `• Pass ID: #${randomCode}\n` +
+          `• Name: ${displayName}\n` +
+          `• 2027 Goal: ${goalVal}\n` +
+          `• Preferred Slot: ${slotVal}\n` +
+          `Please confirm when I can walk in for Day 1!`;
+
+        if (activatePassBtn) activatePassBtn.href = buildWaUrl(waPassMsg);
+      }
+
+      nameInput?.addEventListener('input', updateVipPass);
+      slotSelect?.addEventListener('change', updateVipPass);
+      visitorGoalSelect?.addEventListener('change', () => {
+        const matchedCard = Array.from(goalCards).find(c => c.getAttribute('data-goal') === visitorGoalSelect.value);
+        setActiveGoal(visitorGoalSelect.value, matchedCard?.getAttribute('data-protocol'));
+      });
+
+      // Initialize default goal & pass
+      setActiveGoal('Fat Loss & Inch Drop (6–10 kg)', goalCards[0]?.getAttribute('data-protocol'));
+
+      // 4. Calorie & Protein Estimator
+      const weightInput = document.getElementById('calc-weight');
+      const calcGoalSelect = document.getElementById('calc-goal');
+      const outCalories = document.getElementById('out-calories');
+      const outProtein = document.getElementById('out-protein');
+      const calcError = document.getElementById('calc-error');
+      const dietWaBtn = document.getElementById('diet-wa-btn');
+
+      function updateCalculator() {
+        const w = parseFloat(weightInput?.value || '72');
+        const mode = calcGoalSelect?.value || 'loss';
+
+        if (isNaN(w) || w < 30 || w > 200) {
+          calcError?.classList.remove('hidden');
+          return;
+        }
+        calcError?.classList.add('hidden');
+
+        const cals = mode === 'loss' ? Math.round((w * 24) / 10) * 10 : Math.round((w * 31) / 10) * 10;
+        const prot = mode === 'loss' ? Math.round(w * 1.6) : Math.round(w * 1.8);
+        const goalLabel = mode === 'loss' ? 'Fat Loss' : 'Muscle Gain';
+
+        if (outCalories) outCalories.textContent = `${cals.toLocaleString('en-IN')} kcal`;
+        if (outProtein) outProtein.textContent = `${prot} g`;
+
+        if (dietWaBtn) {
+          dietWaBtn.href = buildWaUrl(
+            `Hi ${GYM_CONFIG.gymName} team, my weight is ${w} kg and my 2027 goal is ${goalLabel} (~${cals} kcal / ${prot}g protein). Can I get a sample Indian diet chart during my free trial?`
+          );
+        }
+      }
+
+      weightInput?.addEventListener('input', updateCalculator);
+      calcGoalSelect?.addEventListener('change', updateCalculator);
+      updateCalculator();
+
+      // 5. FAQ Accordion
+      document.querySelectorAll('.faq-trigger').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const item = btn.closest('.faq-item');
+          const content = item.querySelector('.faq-content');
+          const icon = btn.querySelector('.faq-icon');
+          const isOpen = !content.classList.contains('hidden');
+
+          document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
+          document.querySelectorAll('.faq-icon').forEach(i => { i.textContent = '+'; });
+
+          if (!isOpen) {
+            content.classList.remove('hidden');
+            icon.textContent = '−';
+          }
+        });
+      });
+
+      // 6. Scroll Reveal Observer
+      const revealEls = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.1 });
+        revealEls.forEach(el => observer.observe(el));
+      } else {
+        revealEls.forEach(el => el.classList.add('visible'));
+      }
+    })();
+  </script>
+</body>
+
+</html>
